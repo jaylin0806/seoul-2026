@@ -1,0 +1,15 @@
+{
+  "name": "2026 首爾 6 日",
+  "short_name": "首爾 6 日",
+  "description": "首爾自由行隨身手冊：行程、美食清單、Naver 地圖、實用資訊",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#faf7f2",
+  "lang": "zh-Hant",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
